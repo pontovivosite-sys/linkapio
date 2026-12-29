@@ -1,0 +1,17 @@
+{
+  "name": "Linkápio — Cardápio Digital",
+  "short_name": "Linkápio",
+  "description": "Cardápio digital em um link com adicionais, sacola, Pix e pedido organizado no WhatsApp.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#14110f",
+  "theme_color": "#ef6820",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
